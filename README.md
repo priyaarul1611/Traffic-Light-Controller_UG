@@ -132,7 +132,7 @@ endmodule
 ```
 
 ## Expected Output
-
+<img width="800" height="700" alt="image" src="https://github.com/user-attachments/assets/62a6610d-0660-45e8-b724-c0dc99af560a" />
 
 ## Result
 
